@@ -1,4 +1,4 @@
 # exportWord usage
-### generate
+### generate:
 ### $word = new word(); 
 ### $word->write($html);
